@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session grant",
+    "description": "After one approval in the current session, later approval prompts are allowed immediately. Revoke it from the composer. The grant stays in memory for this process only."
+  }
+}
