@@ -1,7 +1,7 @@
 {
   "name": "dsh-session-grant",
   "type": "module",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "sideEffects": false,
   "description": "当前会话授权后，后续审批直接放行，并可在输入区撤销。",
